@@ -5,5 +5,13 @@
 Descrizione sintetica dell'obiettivo del software.
 
 ### Team
-- Tuo Nome
+- Michele
 - Rebecca
+- Anna
+- Caterina
+- Tommaso
+- Sofia
+- Lisa
+- Lorenzo
+- Ivan
+- Mila
